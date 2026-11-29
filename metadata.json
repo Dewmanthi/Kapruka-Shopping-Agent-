@@ -1,0 +1,8 @@
+{
+  "name": "Remix: Kapruka Shopping Agent",
+  "description": "An interactive, visual AI shopping assistant for Kapruka powered by Gemini and the Model Context Protocol (MCP), supporting Sinhala, Singlish, and English.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
